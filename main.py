@@ -33,11 +33,11 @@ while True:
 
 def calculate (mass, age):
     for name, data in planets.items():
-        mass = int(mass) * data["g"] / 9.81
+        planet_mass = mass * data["g"] / 9.81
         if data["year"] is not None:
-            age = age * 365.25 / data["year"]
-            print (f"{name} - вес: {round(mass,2)}, возраст: {round(age, 2)}")
+            planet_age = age * 365.25 / data["year"]
+            print (f"{name} - вес: {round(planet_mass,2)}, возраст: {round(planet_age, 2)}")
         else:
-            print (f"{name} - вес: {round(mass,2)}, возраст посчитать невозможно")
+            print (f"{name} - вес: {round(planet_mass,2)}, возраст посчитать невозможно")
 
-calculate(mass_txt, age_txt)
+calculate(mass, age)
