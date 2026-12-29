@@ -36,3 +36,15 @@ def calculate (mass, age):
         result.append({"name": name, "mass": planet_mass, "percent": percent, "age": planet_age, "arrow": arrow})
 
     return result
+
+def find_lightest (result):
+    lightest = min(result, key=lambda item: abs(item["age"]))
+    return lightest
+
+def find_heaviest (result): 
+    heaviest = max(result, key=lambda item: abs(item["mass"]))
+    return heaviest
+
+def find_closest (result, mass):
+    closest = min(result, key=lambda item: abs(item["mass"] - mass))
+    return closest
